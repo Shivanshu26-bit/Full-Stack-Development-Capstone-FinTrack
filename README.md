@@ -2,10 +2,20 @@
 
 A MERN-stack capstone project that helps users record income and expenses, manage monthly budgets, track savings goals and understand their spending through visual reports.
 
-**Student:** Shivanshu Shukla  
-**Course:** BCA (AI & DS), Semester 3, Section B  
-**Subject:** Full Stack Development / Backend Web Development  
-**Selected theme:** Personal Finance & Expense Management System (Theme 5)
+## Student Details
+
+| Particular | Details |
+|---|---|
+| Student Name | Shivanshu Shukla |
+| Roll Number | 2501060131 |
+| Course | BCA (AI & DS) |
+| Semester | 3rd Semester |
+| Section | B |
+| Academic Session | 2026–27 |
+| Subject | Backend Web Development |
+| Submitted To | Mohd Shadav |
+| Designation | SDE & Technical Trainer |
+| Project Theme | Personal Finance & Expense Management System |
 
 ## Live Deployment
 
