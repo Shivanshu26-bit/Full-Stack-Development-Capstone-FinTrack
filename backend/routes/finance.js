@@ -44,7 +44,7 @@ router.get('/transactions', asyncRoute(async (req, res) => {
 router.put('/transactions/:id', asyncRoute(async (req, res) => {
     const data = transactionData(req.body);
     if (!data || !mongoose.isValidObjectId(req.params.id)) return res.status(400).json({ message: 'Invalid transaction details' });
-    const transaction = await Transaction.findOneAndUpdate({ _id: req.params.id, user: req.userId }, data, { new: true, runValidators: true });
+    const transaction = await Transaction.findOneAndUpdate({ _id: req.params.id, user: req.userId }, data, { returnDocument: 'after', runValidators: true });
     if (!transaction) return res.status(404).json({ message: 'Transaction not found' });
     res.json(transaction);
 }));
@@ -66,7 +66,7 @@ router.put('/budget/:month', asyncRoute(async (req, res) => {
     const month = req.params.month;
     const { limit } = req.body || {};
     if (!validMonth(month) || !validMoney(limit)) return res.status(400).json({ message: 'Invalid budget details' });
-    const budget = await Budget.findOneAndUpdate({ user: req.userId, month }, { $set: { limit } }, { new: true, upsert: true, runValidators: true });
+    const budget = await Budget.findOneAndUpdate({ user: req.userId, month }, { $set: { limit } }, { returnDocument: 'after', upsert: true, runValidators: true });
     res.json(budget);
 }));
 
@@ -82,7 +82,7 @@ router.get('/goals', asyncRoute(async (req, res) => {
 router.put('/goals/:id', asyncRoute(async (req, res) => {
     const data = goalData(req.body);
     if (!data || !mongoose.isValidObjectId(req.params.id)) return res.status(400).json({ message: 'Invalid goal details' });
-    const goal = await Goal.findOneAndUpdate({ _id: req.params.id, user: req.userId }, data, { new: true, runValidators: true });
+    const goal = await Goal.findOneAndUpdate({ _id: req.params.id, user: req.userId }, data, { returnDocument: 'after', runValidators: true });
     if (!goal) return res.status(404).json({ message: 'Goal not found' });
     res.json(goal);
 }));
