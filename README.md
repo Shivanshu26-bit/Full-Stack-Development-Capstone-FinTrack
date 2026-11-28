@@ -7,6 +7,26 @@ A MERN-stack capstone project that helps users record income and expenses, manag
 **Subject:** Full Stack Development / Backend Web Development  
 **Selected theme:** Personal Finance & Expense Management System (Theme 5)
 
+## Live Deployment
+
+| Component | Link |
+|---|---|
+| Live Application | [Launch FinTrack](https://fintrack-frontend-s954.onrender.com) |
+| Backend API | [FinTrack Backend](https://fintrack-backend-eghc.onrender.com) |
+| Source Code | [GitHub Repository](https://github.com/Shivanshu26-bit/Full-Stack-Development-Capstone-FinTrack) |
+
+### Deployment Architecture
+
+- **Frontend:** React.js and Vite — Render Static Site
+- **Backend:** Node.js and Express.js — Render Web Service
+- **Database:** MongoDB Atlas
+- **Authentication:** JWT and bcryptjs
+- **Version Control:** Git and GitHub
+
+The application is deployed online and can operate independently of the developer's local computer.
+
+**Note:** The backend uses Render's free hosting tier, so the initial request after inactivity may take longer.
+
 ## Live application
 
 Deployment pending. Add the public frontend URL here after successful deployment.
